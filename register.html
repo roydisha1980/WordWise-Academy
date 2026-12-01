@@ -1,0 +1,47 @@
+<html>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Register | WordWise Academy</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>📕 WordWise Academy</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+<li><a href="languages.html">Languages</a></li>
+<li><a href="vocabulary.html">Vocabulary</a></li>
+<li><a href="grammar.html">Grammar</a></li>
+<li><a href="quizzes.html">Quizzes</a></li>
+<li><a href="register.html" class="active">Register</a></li>
+<li><button id="themeBtn" type="button">🌙 Mode</button></li></ul></nav></header><main>
+<h2>Join WordWise Academy</h2>
+<form id="regForm" novalidate>
+<label for="name">Full name</label><input id="name" type="text">
+<span class="error" id="e-name"></span>
+<label for="email">Email</label>
+<input id="email" type="email">
+<span class="error" id="e-email"></span>
+<label for="contact">Contact number</label>
+<input id="contact" type="tel" inputmode="numeric" placeholder="e.g. 9876543210">
+<span class="error" id="e-contact"></span>
+<label for="course">Language</label>
+<select id="course"><option value="">-- Select --</option></select>
+<span class="error" id="e-course"></span>
+<fieldset>
+    <legend>Level</legend>
+    <label><input type="radio" name="level" value="Beginner"> Beginner</label> 
+    <label><input type="radio" name="level" value="Intermediate"> Intermediate</label> 
+    <label><input type="radio" name="level" value="Advanced"> Advanced</label>
+</fieldset>
+<span class="error" id="e-level"></span>
+<button class="btn" type="submit">Register</button>
+</form>
+<div id="regMsg"></div>
+</main>
+<footer>
+    <p> WordWise Academy</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<html>
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vocabulary | WordWise Academy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>📕 WordWise Academy</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="languages.html">Languages</a></li>
+            <li><a href="vocabulary.html" class="active">Vocabulary</a></li>
+            <li><a href="grammar.html">Grammar</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><button id="themeBtn" type="button">🌙 Mode</button></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <h2 id="pageTitle"></h2>
+    <div id="picker"></div>
+<div class="flash" id="flash" title="Click to flip"></div>
+<button class="btn" id="prevBtn" type="button">⬅ Previous word</button>
+<button class="btn" id="flipBtn" type="button">Flip card</button>
+<button class="btn" id="nextBtn" type="button">Next word ➜</button>
+<p>Word <strong id="pos">1</strong> of <span id="total">20</span> &middot; Unique words viewed: <strong id="learned">0</strong>
+</p>
+</main>
+<footer><p> WordWise Academy </p></footer>
+<script src="script.js"></script>
+</body>
+</html>

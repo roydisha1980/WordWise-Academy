@@ -1,0 +1,22 @@
+<academy name="WordWise Academy">
+  <language id="ja"><name>Japanese</name><greeting>こんにちは</greeting>
+    <level name="Beginner"><lesson type="Vocabulary">Greetings and basics</lesson><lesson type="Grammar">Particles wa and o</lesson><lesson type="Quiz" count="4">Beginner quiz</lesson></level>
+    <level name="Intermediate"><lesson type="Vocabulary">Daily life</lesson><lesson type="Grammar">Particles de and e</lesson><lesson type="Quiz" count="4">Intermediate quiz</lesson></level>
+    <level name="Advanced"><lesson type="Vocabulary">Abstract words</lesson><lesson type="Grammar">Desire and obligation</lesson><lesson type="Quiz" count="4">Advanced quiz</lesson></level>
+  </language>
+  <language id="ko"><name>Korean</name><greeting>안녕하세요</greeting>
+    <level name="Beginner"><lesson type="Vocabulary">Greetings and basics</lesson><lesson type="Grammar">Polite endings</lesson><lesson type="Quiz" count="4">Beginner quiz</lesson></level>
+    <level name="Intermediate"><lesson type="Vocabulary">Daily life</lesson><lesson type="Grammar">Place and company particles</lesson><lesson type="Quiz" count="4">Intermediate quiz</lesson></level>
+    <level name="Advanced"><lesson type="Vocabulary">Abstract words</lesson><lesson type="Grammar">Wishes and conditions</lesson><lesson type="Quiz" count="4">Advanced quiz</lesson></level>
+  </language>
+  <language id="fr"><name>French</name><greeting>Bonjour</greeting>
+    <level name="Beginner"><lesson type="Vocabulary">Greetings and basics</lesson><lesson type="Grammar">Être and avoir</lesson><lesson type="Quiz" count="4">Beginner quiz</lesson></level>
+    <level name="Intermediate"><lesson type="Vocabulary">Daily life</lesson><lesson type="Grammar">Aller and boire</lesson><lesson type="Quiz" count="4">Intermediate quiz</lesson></level>
+    <level name="Advanced"><lesson type="Vocabulary">Abstract words</lesson><lesson type="Grammar">Imparfait and subjonctif</lesson><lesson type="Quiz" count="4">Advanced quiz</lesson></level>
+  </language>
+  <language id="es"><name>Spanish</name><greeting>Hola</greeting>
+    <level name="Beginner"><lesson type="Vocabulary">Greetings and basics</lesson><lesson type="Grammar">Verb ser</lesson><lesson type="Quiz" count="4">Beginner quiz</lesson></level>
+    <level name="Intermediate"><lesson type="Vocabulary">Daily life</lesson><lesson type="Grammar">Preterite and present</lesson><lesson type="Quiz" count="4">Intermediate quiz</lesson></level>
+    <level name="Advanced"><lesson type="Vocabulary">Abstract words</lesson><lesson type="Grammar">Subjunctive and conditional</lesson><lesson type="Quiz" count="4">Advanced quiz</lesson></level>
+  </language>
+</academy>
